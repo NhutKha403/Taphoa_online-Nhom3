@@ -1,0 +1,35 @@
+/* style-admin.css - giao diện khu vực quản trị (admin/*.php). Dùng cùng style-index.css cho header/footer. */
+/* Đơn hàng (khách + admin) */
+.order-card{border:1px solid #e5e7eb;border-radius:8px;padding:14px 16px;margin:14px 0;background:#fff}
+.order-head{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-bottom:8px}
+.push-right{margin-left:auto}
+.order-meta{color:#444;font-size:14px;line-height:1.6;margin-top:8px}
+.badge{padding:3px 10px;border-radius:12px;font-size:12px;color:#fff;background:#6b7280}
+.st-pending{background:#d97706}.st-confirmed{background:#2563eb}.st-shipping{background:#7c3aed}
+.st-completed{background:#16a34a}.st-cancelled{background:#dc2626}
+
+/* Bảng + form admin */
+.admin-main{padding:20px 0 40px}
+.admin-nav{display:flex;gap:8px;margin:12px 0 20px;flex-wrap:wrap}
+.admin-nav a{padding:8px 16px;border-radius:6px;background:#f3f4f6;color:#333;text-decoration:none}
+.admin-nav a.on,.admin-nav a:hover{background:#16a34a;color:#fff}
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:24px}
+.stat-box{background:#f0fdf4;border:1px solid #bbf7d0;border-radius:8px;padding:14px;text-align:center}
+.stat-box .n{font-size:24px;font-weight:700;color:#166534}
+.tbl{width:100%;border-collapse:collapse;margin:10px 0;font-size:14px}
+.tbl th,.tbl td{border-bottom:1px solid #e5e7eb;padding:8px 10px;text-align:left;vertical-align:middle}
+.tbl th{background:#f9fafb}
+.tbl .r{text-align:right}.tbl .sum td{font-weight:700}.nowrap{white-space:nowrap}
+.thumb{width:44px;height:44px;object-fit:cover;border-radius:4px}
+.thumb-lg{width:120px;height:120px;object-fit:cover;border-radius:6px;margin:6px 0}
+.admin-form{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:16px;margin-bottom:24px}
+.admin-form label{display:block;margin:10px 0;font-size:14px}
+.admin-form input[type=text],.admin-form input[type=number],.admin-form select,.admin-form textarea{width:100%;padding:8px;border:1px solid #d1d5db;border-radius:6px;margin-top:4px;box-sizing:border-box}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.grid3{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px}
+.abtn{display:inline-block;background:#16a34a;color:#fff;border:0;padding:9px 18px;border-radius:6px;cursor:pointer;text-decoration:none;font-size:14px}
+.abtn.gray{background:#6b7280}
+.linkbtn{background:none;border:0;color:#dc2626;cursor:pointer;padding:0;font-size:14px;text-decoration:underline}
+.filter-bar{margin-bottom:10px}
+.status-form{margin-top:10px;display:flex;gap:8px;align-items:center}
+@media(max-width:700px){.grid2,.grid3{grid-template-columns:1fr}}
