@@ -20,7 +20,7 @@ $backUrl     = '../pages/chitietsanpham.php?id=' . $id;
     <title><?= e($pageTitle) ?></title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="../assets/css/style-index.css">
-    <link rel="stylesheet" href="../assets/css/extra.css">
+    <link rel="stylesheet" href="../assets/css/style-extra.css">
 </head>
 <body>
     <?php require __DIR__ . '/../includes/site-header.php'; ?>

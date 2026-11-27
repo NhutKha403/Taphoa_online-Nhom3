@@ -35,7 +35,7 @@ $products = db()->query('SELECT IdSP, TenSP, Gia, HinhAnh FROM san_pham ORDER BY
                         <h4><?= e(trim($p['TenSP'])) ?></h4>
                         <p class="price-current"><?= money($p['Gia']) ?></p>
                         <br />
-                        <a class="btn-add" href="pages/chitietsanpham.php?id=<?= (int)$p['IdSP'] ?>">Xem sản phẩm</a>
+                        <a style="text-decoration:none" class="btn-add" href="pages/chitietsanpham.php?id=<?= (int)$p['IdSP'] ?>">Xem sản phẩm</a>
                     </article>
                 <?php endforeach; ?>
             </div>

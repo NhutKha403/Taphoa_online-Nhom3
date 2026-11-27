@@ -157,9 +157,6 @@ $user     = current_user();
             <?php endif; ?>
         </section>
     </main>
-
-    <?php require __DIR__ . '/../includes/site-footer.php'; ?>
-
     <script>
         // Bấm nút - / + : đổi số lượng rồi gửi form cập nhật giỏ hàng (action=update)
         function changeQty(btn, delta) {

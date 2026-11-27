@@ -1,8 +1,6 @@
 <?php
 require_once __DIR__ . '/../includes/bootstrap.php';
 $base = '../';
-
-// Nhận cả ?category= (chuẩn mới) lẫn ?maloai= (link cũ của trang chi tiết)
 $categoryId = (int)($_GET['category'] ?? $_GET['maloai'] ?? 0);
 $keyword    = trim((string)($_GET['q'] ?? ''));
 $page       = max(1, (int)($_GET['page'] ?? 1));
@@ -39,8 +37,6 @@ function pageUrl(int $page, int $categoryId, string $keyword): string
     if ($keyword !== '') $q['q'] = $keyword;
     return 'sanpham.php?' . http_build_query($q);
 }
-
-// Địa chỉ để quay lại sau khi thêm vào giỏ (tính từ thư mục actions/)
 $backUrl = '../pages/sanpham.php' . (!empty($_SERVER['QUERY_STRING']) ? '?' . $_SERVER['QUERY_STRING'] : '');
 $activeCategory = $categoryId;
 ?>
@@ -52,7 +48,7 @@ $activeCategory = $categoryId;
     <title>Sản phẩm - Tạp Hóa Online</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="../assets/css/style-index.css">
-    <link rel="stylesheet" href="../assets/css/extra.css">
+    <link rel="stylesheet" href="../assets/css/style-extra.css">
 </head>
 <body>
     <?php require __DIR__ . '/../includes/site-header.php'; ?>

@@ -1,6 +1,6 @@
-/* CSS bổ sung cho các trang mới: đơn hàng, admin, nút thêm vào giỏ.
+/* /* CSS bổ sung cho các trang mới: đơn hàng, admin, nút thêm vào giỏ.
    Chỉ thêm class mới, không ghi đè style của các file CSS có sẵn. */
-.add-form{margin-top:8px}
+.add-form{margin-top:8px} */
 .add-form .btn-add{cursor:pointer;border:0}
 .out-of-stock{color:#dc2626;font-weight:600;margin-top:8px}
 .detail-cat{color:#666;margin:4px 0 8px}
