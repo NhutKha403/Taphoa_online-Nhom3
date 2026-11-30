@@ -41,7 +41,7 @@ $user     = current_user();
             <?php else: ?>
                 <div class="checkout-grid">
 
-                    <!-- CỘT TRÁI: THÔNG TIN GIAO HÀNG & THANH TOÁN -->
+                    <!-- Thông tin giao hàng & thanh toán-->
                     <div class="checkout-card">
                         <h3 class="card-title"><i class="fa-solid fa-user-gear"></i> Thông tin giao hàng</h3>
 
@@ -102,8 +102,7 @@ $user     = current_user();
                             </button>
                         </form>
                     </div>
-
-                    <!-- CỘT PHẢI: ĐƠN HÀNG CỦA BẠN -->
+                    <!--Đơn hàng-->
                     <div class="checkout-card">
                         <h3 class="card-title"><i class="fa-solid fa-list-check"></i> Đơn hàng của bạn</h3>
 
